@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=180&section=header&text=Matheus%20Mendes&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%" alt="Matheus Mendes" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Analista+de+Sistemas;Formado+em+ADS+pela+UNISUAM;Python+%7C+Laravel+%7C+Java;Sistemas+de+gest%C3%A3o+e+redes" alt="Frases animadas" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&height=40&lines=Analista+de+Sistemas;Formado+em+ADS+pela+UNISUAM;Python+%7C+Laravel+%7C+Java;Sistemas+de+gest%C3%A3o+e+redes" alt="Frases animadas" />
 </p>
 
 <p align="center">
@@ -27,10 +27,24 @@ class Matheus:
     buscando = "Oportunidade como Dev Back-end / Analista de Sistemas"
 ```
 
+## 💡 Sobre mim
+
+- 🔎 Em busca de oportunidades como **Desenvolvedor Backend** ou **Analista de Sistemas**
+- 🧩 Curto unir desenvolvimento web com infraestrutura e redes
+- ✅ Valorizo código limpo, validação de dados e testes automatizados
+- 🌱 Sempre estudando algo novo e aplicando em projetos práticos
+
+## 🐍 Minhas contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MatheusHenrique09/MatheusHenrique09/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MatheusHenrique09/MatheusHenrique09/output/github-snake.svg" />
+  <img alt="Gráfico de contribuições com cobrinha" src="https://raw.githubusercontent.com/MatheusHenrique09/MatheusHenrique09/output/github-snake.svg" />
+</picture>
+
 ## 🛠️ Tecnologias
 
 **Back-end**
-
 
 <img src="https://skillicons.dev/icons?i=python,php,laravel,java,c" alt="Back-end" />
 
@@ -50,20 +64,12 @@ class Matheus:
 
 - **Tecnólogo em Análise e Desenvolvimento de Sistemas**: UNISUAM (2º melhor desempenho do curso)
 
-## 💡 Sobre mim
-
-- 🔎 Em busca de oportunidades como **Desenvolvedor Backend** ou **Analista de Sistemas**
-- 🧩 Curto unir desenvolvimento web com infraestrutura e redes
-- ✅ Valorizo código limpo, validação de dados e testes automatizados
-- 🌱 Sempre estudando algo novo e aplicando em projetos práticos
-
 <details>
 <summary><b>📚 Em que estou focado agora</b></summary>
 
 <br>
 
 - 🔧 Aprofundando Python, Laravel e testes automatizados
-
 - 🌐 Explorando redes e infraestrutura
 - 🚀 Construindo projetos práticos para o portfólio
 
