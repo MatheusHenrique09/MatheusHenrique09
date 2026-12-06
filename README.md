@@ -2,18 +2,18 @@
 
 Analista de Sistemas e graduando em Análise e Desenvolvimento de Sistemas (ADS), direto do Rio de Janeiro. Gosto de construir sistemas que resolvem problemas reais, de gestão a monitoramento de redes.
 
+## 💡 Sobre mim
+
+- 🔎 Em busca de oportunidades como **Desenvolvedor Backend** ou **Analista de Sistemas**
+- 🧩 Curto unir desenvolvimento web com infraestrutura e redes
+- ✅ Valorizo código limpo, validação de dados e testes automatizados
+- 🌱 Sempre estudando algo novo e aplicando em projetos práticos
+
 ## 🛠️ Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,php,laravel,java,c,html,css,js,sqlite,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,php,laravel,java,c,html,css,js,mysql,git,github" />
 </p>
-
-## 🚀 Projetos em destaque
-
-- **[network-asset-monitor](https://github.com/MatheusHenrique09/network-asset-monitor)**: monitor de ativos de rede em Python, com verificação de disponibilidade, latência e diagnóstico de hosts.
-- **[pharmacy-inventory-system](https://github.com/MatheusHenrique09/pharmacy-inventory-system)**: controle de estoque de farmácia em Laravel, com lotes, validade e alertas de estoque mínimo.
-- **[library-management-laravel](https://github.com/MatheusHenrique09/library-management-laravel)**: CRUD completo de biblioteca com busca em tempo real.
-- **[text-stylometry-detector](https://github.com/MatheusHenrique09/text-stylometry-detector)**: análise estatística de texto para identificar assinatura estilométrica.
 
 ## 📚 Atualmente
 
