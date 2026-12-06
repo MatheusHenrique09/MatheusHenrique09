@@ -29,19 +29,22 @@ class Matheus:
 
 ## 🛠️ Tecnologias
 
-| Área | Stack |
+**Back-end**
 
-|---|---|
-| **Back-end** | <img src="https://skillicons.dev/icons?i=python,php,laravel,java,c" alt="Back-end" /> |
-| **Front-end** | <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="Front-end" /> |
-| **Banco de dados** | <img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="Banco de dados" /> |
-| **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Ferramentas" /> |
 
-## 📊 Linguagens mais usadas
+<img src="https://skillicons.dev/icons?i=python,php,laravel,java,c" alt="Back-end" />
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusHenrique09&layout=compact&langs_count=6&hide=blade&theme=tokyonight&bg_color=0D1117&border_color=30363d" alt="Linguagens mais usadas" />
-</p>
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="Front-end" />
+
+**Banco de dados**
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="Banco de dados" />
+
+**Ferramentas**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Ferramentas" />
 
 ## 🎓 Formação
 
@@ -60,9 +63,9 @@ class Matheus:
 <br>
 
 - 🔧 Aprofundando Python, Laravel e testes automatizados
+
 - 🌐 Explorando redes e infraestrutura
 - 🚀 Construindo projetos práticos para o portfólio
-
 
 </details>
 
