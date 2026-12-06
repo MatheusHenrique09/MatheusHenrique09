@@ -1,6 +1,6 @@
 # Olá, eu sou o Matheus 👋
 
-Analista de Sistemas e graduando em Análise e Desenvolvimento de Sistemas (ADS), direto do Rio de Janeiro. Gosto de construir sistemas que resolvem problemas reais, de gestão a monitoramento de redes.
+Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas (ADS), direto do Rio de Janeiro. Gosto de construir sistemas que resolvem problemas reais, de gestão a monitoramento de redes.
 
 ## 💡 Sobre mim
 
@@ -17,9 +17,9 @@ Analista de Sistemas e graduando em Análise e Desenvolvimento de Sistemas (ADS)
 
 ## 📚 Atualmente
 
-- 🎓 Cursando ADS
 - 🔧 Aprofundando Python, Laravel e testes automatizados
 - 🌐 Explorando redes e infraestrutura
+- 🚀 Construindo projetos práticos para o portfólio
 
 ## 📫 Contato
 
