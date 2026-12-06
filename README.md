@@ -1,5 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=170&section=header&text=Matheus%20Mendes&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Analista%20de%20Sistemas%20%7C%20Desenvolvedor%20Back-end&descSize=16&descAlignY=60&descColor=c9d1d9" width="100%" alt="Matheus Mendes - Analista de Sistemas e Desenvolvedor Back-end" />
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=150&section=header&text=Matheus%20Mendes&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Analista%20de%20Sistemas%20%7C%20Desenvolvedor%20Back-end&descSize=16&descAlignY=62&descColor=c9d1d9" width="100%" alt="Matheus Mendes - Analista de Sistemas e Desenvolvedor Back-end" />
 <p align="center">
   <a href="https://www.linkedin.com/in/matheus-mendes-9a10b0290"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:matheushdom@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
@@ -22,13 +21,10 @@ Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas pela **UN
 | Ferramentas | Git, GitHub, Linux, VS Code |
 | Outras áreas | Redes, monitoramento de infraestrutura, POO, testes unitários |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,php,laravel,java,c,html,css,js,bootstrap,mysql,sqlite,git,github,linux,vscode" alt="Tecnologias" />
-</p>
-
 ## Formação
 
 **Tecnólogo em Análise e Desenvolvimento de Sistemas**, UNISUAM
+
 Concluído com o 2º melhor desempenho do curso.
 
 ## Projetos
