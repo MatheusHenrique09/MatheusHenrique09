@@ -1,6 +1,6 @@
 # Olá, eu sou o Matheus 👋
 
-Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas (ADS), direto do Rio de Janeiro. Gosto de construir sistemas que resolvem problemas reais, de gestão a monitoramento de redes.
+Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas (ADS) pela UNISUAM, direto do Rio de Janeiro. Gosto de construir sistemas que resolvem problemas reais, de gestão a monitoramento de redes.
 
 ## 💡 Sobre mim
 
@@ -8,6 +8,10 @@ Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas (ADS), di
 - 🧩 Curto unir desenvolvimento web com infraestrutura e redes
 - ✅ Valorizo código limpo, validação de dados e testes automatizados
 - 🌱 Sempre estudando algo novo e aplicando em projetos práticos
+
+## 🎓 Formação
+
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas**: UNISUAM (2º melhor desempenho do curso)
 
 ## 🛠️ Tecnologias
 
