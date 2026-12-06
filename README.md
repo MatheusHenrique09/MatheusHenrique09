@@ -4,9 +4,48 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Analista+de+Sistemas;Formado+em+ADS+pela+UNISUAM;Python+%7C+Laravel+%7C+Java;Sistemas+de+gest%C3%A3o+e+redes" alt="Frases animadas" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/matheus-mendes-9a10b0290"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:matheushdom@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://matheushenrique09.github.io/developer-portfolio/"><img src="https://img.shields.io/badge/Portfólio-222?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" /></a>
+  <img src="https://komarev.com/ghpvc/?username=MatheusHenrique09&label=Visitas&color=58a6ff&style=for-the-badge" alt="Visitas" />
+</p>
+
+---
+
 ## 👋 Olá, eu sou o Matheus
 
-Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas (ADS) pela UNISUAM, direto do Rio de Janeiro. Gosto de construir sistemas que resolvem problemas reais, de gestão a monitoramento de redes.
+Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas (ADS) pela **UNISUAM**, direto do Rio de Janeiro. Gosto de construir sistemas que resolvem problemas reais, de gestão a monitoramento de redes.
+
+```python
+class Matheus:
+    cargo = "Analista de Sistemas"
+    formacao = "Tecnólogo em ADS (UNISUAM)"
+    local = "Rio de Janeiro, BR"
+    stack = ["Python", "PHP/Laravel", "Java", "C"]
+    interesses = ["Back-end", "Redes", "Infraestrutura"]
+    buscando = "Oportunidade como Dev Back-end / Analista de Sistemas"
+```
+
+## 🛠️ Tecnologias
+
+| Área | Stack |
+
+|---|---|
+| **Back-end** | <img src="https://skillicons.dev/icons?i=python,php,laravel,java,c" alt="Back-end" /> |
+| **Front-end** | <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap" alt="Front-end" /> |
+| **Banco de dados** | <img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="Banco de dados" /> |
+| **Ferramentas** | <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Ferramentas" /> |
+
+## 📊 Linguagens mais usadas
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusHenrique09&layout=compact&langs_count=6&hide=blade&theme=tokyonight&bg_color=0D1117&border_color=30363d" alt="Linguagens mais usadas" />
+</p>
+
+## 🎓 Formação
+
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas**: UNISUAM (2º melhor desempenho do curso)
 
 ## 💡 Sobre mim
 
@@ -15,27 +54,18 @@ Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas (ADS) pel
 - ✅ Valorizo código limpo, validação de dados e testes automatizados
 - 🌱 Sempre estudando algo novo e aplicando em projetos práticos
 
-## 🎓 Formação
+<details>
+<summary><b>📚 Em que estou focado agora</b></summary>
 
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas**: UNISUAM (2º melhor desempenho do curso)
-
-## 🛠️ Tecnologias
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,php,laravel,java,c,html,css,js,mysql,git,github" alt="Tecnologias" />
-</p>
-
-## 📚 Atualmente
+<br>
 
 - 🔧 Aprofundando Python, Laravel e testes automatizados
 - 🌐 Explorando redes e infraestrutura
 - 🚀 Construindo projetos práticos para o portfólio
 
 
-## 📫 Contato
+</details>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-mendes-9a10b0290)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheushdom@gmail.com)
-[![Portfólio](https://img.shields.io/badge/Portfólio-222?style=for-the-badge&logo=githubpages&logoColor=white)](https://matheushenrique09.github.io/developer-portfolio/)
+<p align="center"><i>"Transformando problemas em soluções com código."</i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=100&section=footer" width="100%" alt="" />
