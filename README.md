@@ -7,7 +7,7 @@
 
 ## Sobre mim
 
-Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas pela **UNISUAM**, baseado no Rio de Janeiro. Desenvolvo sistemas de gestão com **PHP/Laravel** e ferramentas de automação e monitoramento de redes com **Python**, com foco em código limpo, validação de dados e testes automatizados.
+Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas pela **UNISUAM**, baseado no Rio de Janeiro. Desenvolvo sistemas de gestão com **PHP/Laravel** e ferramentas de automação e monitoramento de redes com **Python**, com foco em código limpo, validação de dados e testes automatizados com CI (40 testes no PharmaStock, 43 no Gerenciador de Biblioteca).
 
 **Em busca de oportunidade** como Desenvolvedor Back-end ou Analista de Sistemas.
 
@@ -17,7 +17,7 @@ Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas pela **UN
 |---|---|
 | Back-end | Python, PHP, Laravel, Java, C |
 | Front-end | HTML, CSS, JavaScript, Bootstrap |
-| Banco de dados | MySQL, SQLite |
+| Banco de dados | MySQL, PostgreSQL, SQLite |
 | Ferramentas | Git, GitHub, Linux, VS Code |
 | Outras áreas | Redes, monitoramento de infraestrutura, POO, testes unitários |
 
@@ -25,7 +25,7 @@ Analista de Sistemas formado em Análise e Desenvolvimento de Sistemas pela **UN
 
 **Tecnólogo em Análise e Desenvolvimento de Sistemas**, UNISUAM
 
-Concluído com o 2º melhor desempenho do curso.
+Concluído em dezembro de 2025 com CR 9,48 e o 2º melhor desempenho do curso.
 
 ## Projetos
 
@@ -35,6 +35,7 @@ Os projetos em destaque estão fixados logo abaixo. Eles cobrem:
 - **Sistemas de gestão** com Laravel (`pharmacy-inventory-system`, `library-management-laravel`)
 - **POO e testes unitários** com Python (`cli-banking-system`)
 - **Análise estatística de texto** com Python (`text-stylometry-detector`)
+- **Página interativa** em HTML, CSS e JavaScript, com demo ao vivo (`pagina-aniversario-interativa`)
 
 ## Contato
 
